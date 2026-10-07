@@ -1,0 +1,7 @@
+# Core dependency
+numpy>=1.23
+
+# Optional:
+#   gymnasium>=0.29  — only needed for the RL / ContainmentEnv track
+#   torch            — optional, for neural policies on top of gymnasium
+#   matplotlib       — only needed to render the gamma finite-size-scaling figure

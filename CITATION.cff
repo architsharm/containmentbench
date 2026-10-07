@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use ContainmentBench, please cite the following paper."
+title: "ContainmentBench: Topology-Dependent Containment of Chase-Escape Spreading"
+authors:
+  - family-names: Sharma
+    given-names: Archit
+    email: archits1996@gmail.com
+license: Apache-2.0
+repository-code: "https://github.com/architsharm/containmentbench"
+preferred-citation:
+  type: conference-paper
+  title: "Topology-Dependent Containment of Chase-Escape Spreading: A Benchmark and Learned Targeting Policies"
+  authors:
+    - family-names: Sharma
+      given-names: Archit
+  collection-title: "Complex Networks 2026 (Studies in Computational Intelligence)"
+  publisher:
+    name: Springer
+  year: 2026

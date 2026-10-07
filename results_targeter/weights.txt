@@ -1,0 +1,1 @@
+learned weights [degree, frontier, red, bias]: 0.899 1.000 -0.478 0.614

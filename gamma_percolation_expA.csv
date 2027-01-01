@@ -1,0 +1,13 @@
+# Exp A: subcritical finite-cluster susceptibility, open L=256 lattice, rho_c=0.49451
+# S = E[N_win | contained] over trials whose overrun never touches the boundary
+# generator: docs/theory/gamma_percolation.py  (mode A)
+rho,rho_c_minus_rho,S,contained_frac,n
+0.300,0.1945,13.3,1.00,1200
+0.350,0.1445,32.5,1.00,1200
+0.390,0.1045,72.2,1.00,1200
+0.420,0.0745,221.9,1.00,1200
+0.440,0.0545,336.0,0.99,1187
+0.450,0.0445,454.8,0.98,2343
+0.460,0.0345,536.2,0.94,2255
+0.470,0.0245,571.2,0.89,2127
+# clean-fit (contained>0.90) slope: gamma = 2.21   (2D percolation 43/18 = 2.39)

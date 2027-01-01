@@ -1,0 +1,11 @@
+# Exp B: finite-size scaling of the finite-cluster susceptibility AT rho=rho_c=0.49451
+# S_L = E[N_win | contained] on an open L x L lattice seeded at centre
+# generator: docs/theory/gamma_percolation.py  (mode B)
+L,S_L,contained_frac,n
+48,12.7,0.69,2059
+64,22.0,0.69,2069
+96,40.8,0.70,2106
+128,74.1,0.72,1438
+192,135.8,0.74,883
+256,205.5,0.74,893
+# log-log slope: gamma/nu = 1.67  (2D percolation 43/24 = 1.79) => gamma = 2.23 with nu=4/3
